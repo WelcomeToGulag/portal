@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Talent Hub — Admin</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+  <div class="bg-overlay"></div>
+  <div class="grid-noise"></div>
+
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="index.html" data-wipe>
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <h1>Talent Hub</h1>
+          <small>Admin Dashboard</small>
+        </div>
+      </a>
+
+      <nav class="navlinks">
+        <a href="index.html" data-wipe>Home</a>
+        <a href="talent.html" data-wipe>Browse Talent</a>
+        <a href="apply.html" data-wipe>Apply as Talent</a>
+        <a class="admin-only" href="admin.html" data-wipe>Admin</a>
+
+        <span id="userChip"></span>
+        <button id="logoutBtn" class="btn btn-ghost" type="button" style="display:none">Logout</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page container">
+
+    <!-- DASHBOARD -->
+    <section class="panel block reveal">
+      <div class="section-title" style="margin-top:0">
+        <div>
+          <h3>Analytics</h3>
+          <p>Overview and activity</p>
+        </div>
+        <div class="actions" style="margin-top:0">
+          <button id="exportBtn" class="btn btn-ghost" type="button">Export</button>
+          <button id="resetAnalyticsBtn" class="btn btn-ghost" type="button">Reset</button>
+        </div>
+      </div>
+
+      <div class="dash-grid" id="dashCards"></div>
+
+      <div class="dash-row">
+        <div class="dash-panel">
+          <h4>Last 7 Days</h4>
+          <div id="chart7" class="mini-chart"></div>
+        </div>
+
+        <div class="dash-panel">
+          <h4>Page Views</h4>
+          <div id="pageViewsList" class="list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- APPROVALS -->
+    <section class="panel block reveal" style="margin-top:14px">
+      <div class="section-title" style="margin-top:0">
+        <div>
+          <h3>Approvals</h3>
+          <p>Pending applications</p>
+        </div>
+        <div class="pill">
+          <strong id="pendingCount">0</strong> pending •
+          <strong id="approvedCount">0</strong> approved
+        </div>
+      </div>
+
+      <div id="pendingList" class="grid" style="margin-top:12px"></div>
+      <div id="noPending" class="item" style="display:none;margin-top:12px;color:var(--muted)">No pending applications.</div>
+    </section>
+
+    <!-- INTERVIEW REQUESTS -->
+    <section class="panel block reveal" style="margin-top:14px">
+      <h3 style="margin-top:0">Interview Requests</h3>
+      <div id="reqList" class="list" style="margin-top:10px"></div>
+    </section>
+
+    <!-- EVENTS LOG -->
+    <section class="panel block reveal" style="margin-top:14px">
+      <h3 style="margin-top:0">Recent Activity</h3>
+      <div id="eventsList" class="list" style="margin-top:10px"></div>
+    </section>
+
+  </main>
+
+  <script src="js/app.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

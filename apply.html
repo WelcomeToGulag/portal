@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Company Name — Apply</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+  <div class="bg-overlay"></div>
+  <div class="grid-noise"></div>
+
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="index.html" data-wipe>
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <h1>Company Name</h1>
+          <small>Apply</small>
+        </div>
+      </a>
+
+      <nav class="navlinks">
+        <a href="index.html" data-wipe>Home</a>
+        <a href="talent.html" data-wipe>Browse Talent</a>
+        <a href="apply.html" data-wipe>Apply as Talent</a>
+        <a class="admin-only" href="admin.html" data-wipe>Admin</a>
+
+        <span id="userChip"></span>
+        <button id="logoutBtn" class="btn btn-ghost" type="button" style="display:none">Logout</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page container">
+    <div class="section-title reveal">
+      <div>
+        <h3>Submit your profile</h3>
+        <p>Applications require admin approval.</p>
+      </div>
+    </div>
+
+    <section class="panel block reveal">
+      <form id="applyForm">
+        <div class="controls" style="border:none;background:transparent;padding:0">
+          <div class="control">
+            <label>Full Name</label>
+            <input class="input" name="name" required />
+          </div>
+          <div class="control">
+            <label>Role / Position</label>
+            <input class="input" name="role" required />
+          </div>
+          <div class="control">
+            <label>Availability</label>
+            <select name="availability" required>
+              <option value="">Select</option>
+              <option>Full-time</option>
+              <option>Part-time</option>
+            </select>
+          </div>
+          <div class="control">
+            <label>Timezone</label>
+            <input class="input" name="timezone" value="Asia/Manila" />
+          </div>
+          <div class="control">
+            <label>Rate</label>
+            <input class="input" name="rate" placeholder="$ / hr" />
+          </div>
+        </div>
+
+        <hr class="sep">
+
+        <div>
+          <label>Tagline</label>
+          <input class="input" name="tagline" />
+        </div>
+
+        <div style="margin-top:10px">
+          <label>Bio</label>
+          <textarea class="input" name="bio" rows="5" required></textarea>
+        </div>
+
+        <div class="controls" style="border:none;background:transparent;padding:0;margin-top:10px">
+          <div class="control">
+            <label>Skills (comma separated)</label>
+            <input class="input" name="skills" />
+          </div>
+          <div class="control">
+            <label>Tools (comma separated)</label>
+            <input class="input" name="tools" />
+          </div>
+        </div>
+
+        <hr class="sep">
+
+        <div class="controls" style="border:none;background:transparent;padding:0">
+          <div class="control">
+            <label>Profile Photo (optional)</label>
+            <input class="input" type="file" name="photo" accept="image/*" />
+          </div>
+          <div class="control">
+            <label>Resume PDF (optional)</label>
+            <input class="input" type="file" name="resume" accept="application/pdf" />
+          </div>
+        </div>
+
+        <div style="margin-top:10px">
+          <label>Portfolio Links (comma separated)</label>
+          <input class="input" name="portfolio" />
+        </div>
+
+        <div class="actions" style="margin-top:14px">
+          <button class="btn btn-primary" type="submit">Submit</button>
+          <a class="btn btn-ghost" href="talent.html" data-wipe>Browse Talent</a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+  <script src="js/apply.js"></script>
+</body>
+</html>

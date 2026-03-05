@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Company Name — Profile</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+  <div class="bg-overlay"></div>
+  <div class="grid-noise"></div>
+
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="index.html" data-wipe>
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <h1>Company Name</h1>
+          <small>Profile</small>
+        </div>
+      </a>
+
+      <nav class="navlinks">
+        <a href="index.html" data-wipe>Home</a>
+        <a href="talent.html" data-wipe>Browse Talent</a>
+        <a href="apply.html" data-wipe>Apply as Talent</a>
+        <a class="admin-only" href="admin.html" data-wipe>Admin</a>
+
+        <span id="userChip"></span>
+        <button id="logoutBtn" class="btn btn-ghost" type="button" style="display:none">Logout</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page container">
+    <div id="notfound" class="panel block reveal" style="display:none">
+      <h3>Profile not found</h3>
+      <p><a class="link" href="talent.html" data-wipe>Back to Browse Talent</a></p>
+    </div>
+
+    <div id="wrap" class="profile" style="display:none">
+      <section class="panel block reveal">
+        <div style="display:flex;gap:14px;align-items:center">
+          <div class="avatar" style="width:86px;height:86px;border-radius:22px">
+            <img id="photo" alt="Profile photo" />
+          </div>
+          <div>
+            <h2 id="name" style="margin:0;font-size:24px;letter-spacing:-.2px"></h2>
+            <div class="pill" style="margin-top:8px">
+              <strong id="role"></strong>
+              <span style="opacity:.7">•</span>
+              <span id="availability"></span>
+              <span style="opacity:.7">•</span>
+              <span id="timezone"></span>
+            </div>
+            <div style="margin-top:8px;color:var(--muted);font-size:13px">Rate: <span id="rate"></span></div>
+          </div>
+        </div>
+
+        <hr class="sep">
+
+        <h3>Bio</h3>
+        <p id="bio"></p>
+
+        <hr class="sep">
+
+        <h3>Skills</h3>
+        <div id="skills" class="tags"></div>
+
+        <h3 style="margin-top:14px">Tools</h3>
+        <div id="tools" class="tags"></div>
+
+        <hr class="sep">
+
+        <div class="actions">
+          <button id="scheduleBtn" class="btn btn-primary" type="button">Schedule Interview</button>
+          <a class="btn btn-ghost" href="talent.html" data-wipe>Back</a>
+        </div>
+      </section>
+
+      <section class="panel block reveal">
+        <h3>Resume</h3>
+
+        <div id="resumeBox" class="item" style="margin-top:12px">
+          <div id="resumeEmpty" style="display:none;color:var(--muted)">No resume uploaded.</div>
+
+          <div id="resumeReady" style="display:none">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+              <div class="pill"><strong>PDF</strong> • Preview</div>
+              <a id="resumeDownload" class="btn btn-ghost" download>Download</a>
+            </div>
+            <div style="margin-top:12px">
+              <object id="resumeObj" type="application/pdf" width="100%" height="520px"
+                style="border-radius:14px;border:1px solid rgba(255,255,255,.10);overflow:hidden"></object>
+            </div>
+          </div>
+        </div>
+
+        <hr class="sep">
+
+        <h3>Portfolio</h3>
+        <div id="portfolio" class="list"></div>
+      </section>
+    </div>
+  </main>
+
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="box">
+      <div class="head">
+        <b>Schedule Interview</b>
+        <button class="close" id="closeModal" aria-label="Close">✕</button>
+      </div>
+      <div class="body">
+        <form id="scheduleForm">
+          <div class="row">
+            <div>
+              <label>Client Name</label>
+              <input class="input" name="clientName" required />
+            </div>
+            <div>
+              <label>Client Email</label>
+              <input class="input" name="clientEmail" type="email" required />
+            </div>
+          </div>
+
+          <div class="row" style="margin-top:10px">
+            <div>
+              <label>Date</label>
+              <input class="input" name="date" type="date" required />
+            </div>
+            <div>
+              <label>Time</label>
+              <input class="input" name="time" type="time" required />
+            </div>
+          </div>
+
+          <div style="margin-top:10px">
+            <label>Notes</label>
+            <textarea class="input" name="notes" rows="4"></textarea>
+          </div>
+
+          <div class="actions" style="margin-top:12px">
+            <button class="btn btn-primary" type="submit">Submit</button>
+            <button class="btn btn-ghost" type="button" id="cancelBtn">Cancel</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>

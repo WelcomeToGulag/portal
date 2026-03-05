@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Company Name — Browse Talent</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+  <div class="bg-overlay"></div>
+  <div class="grid-noise"></div>
+
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="index.html" data-wipe>
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <h1>Company Name</h1>
+          <small>Browse Talent</small>
+        </div>
+      </a>
+
+      <nav class="navlinks">
+        <a href="index.html" data-wipe>Home</a>
+        <a href="talent.html" data-wipe>Browse Talent</a>
+        <a href="apply.html" data-wipe>Apply as Talent</a>
+        <a class="admin-only" href="admin.html" data-wipe>Admin</a>
+
+        <span id="userChip"></span>
+        <button id="logoutBtn" class="btn btn-ghost" type="button" style="display:none">Logout</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page container">
+    <div class="section-title reveal">
+      <div>
+        <h3>Available Talent</h3>
+        <p>Approved profiles</p>
+      </div>
+      <div class="pill"><strong id="count">0</strong> profiles</div>
+    </div>
+
+    <div class="controls reveal">
+      <div class="control">
+        <label>Search</label>
+        <input id="q" class="input" placeholder="Name, skill, role..." />
+      </div>
+      <div class="control small">
+        <label>Availability</label>
+        <select id="availability">
+          <option value="">All</option>
+          <option>Full-time</option>
+          <option>Part-time</option>
+        </select>
+      </div>
+      <div class="control small">
+        <label>Role</label>
+        <select id="role">
+          <option value="">All</option>
+        </select>
+      </div>
+      <div class="control small">
+        <label>Sort</label>
+        <select id="sort">
+          <option value="newest">Newest</option>
+          <option value="name">Name</option>
+        </select>
+      </div>
+      <div class="control small">
+        <label>&nbsp;</label>
+        <button id="reset" class="btn btn-ghost" type="button">Reset</button>
+      </div>
+    </div>
+
+    <div id="empty" class="panel block reveal" style="display:none;margin-top:14px">
+      <h3>No approved profiles yet</h3>
+      <p>Submit on <a class="link" href="apply.html" data-wipe>Apply as Talent</a> and wait for admin approval.</p>
+    </div>
+
+    <div id="grid" class="grid"></div>
+  </main>
+
+  <script src="js/app.js"></script>
+  <script src="js/talent.js"></script>
+</body>
+</html>

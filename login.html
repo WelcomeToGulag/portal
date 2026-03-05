@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Company Name — Welcome</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+  <div class="bg-overlay"></div>
+  <div class="grid-noise"></div>
+
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="login.html">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <h1>Company Name</h1>
+          <small>Verified Talent • Faster Hiring</small>
+        </div>
+      </a>
+
+      <div class="navlinks">
+        <a href="#auth" id="openAuthTop" class="btn btn-ghost" style="padding:10px 12px">Login</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page container">
+    <!-- HERO -->
+    <section class="hero reveal" style="padding-top:10px">
+      <div class="wrap">
+        <div class="panel hero-left">
+          <div class="kicker"><span class="dot"></span> Talent marketplace built for speed</div>
+          <h2>Hire with confidence. Match with talent faster.</h2>
+          <p>
+            Company Name is a curated directory of candidates looking for work.
+            Browse profiles, review resumes, and request interviews in one place.
+          </p>
+
+          <div class="actions">
+            <button class="btn btn-primary" id="openAuth" type="button">Get Started</button>
+            <button class="btn btn-ghost" id="learnMoreBtn" type="button">Learn More</button>
+          </div>
+
+          <hr class="sep" />
+          <div class="pill"><strong>How it works</strong> • Apply → Approve → Listed → Interview</div>
+        </div>
+
+        <div class="panel hero-right">
+          <div class="stat">
+            <b>Admin-approved listings</b>
+            <span>Only approved candidates appear on the public list.</span>
+          </div>
+          <div class="stat">
+            <b>Resume-ready profiles</b>
+            <span>View candidate info and resume previews instantly.</span>
+          </div>
+          <div class="stat">
+            <b>Interview requests</b>
+            <span>Send interview requests directly from the profile page.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LEARN MORE (TOGGLE) -->
+    <section class="panel block reveal section" id="learnMore" style="display:none">
+      <div class="inner">
+        <div class="section-title" style="margin-top:0">
+          <div>
+            <h3>Why Company Name</h3>
+            <p>Designed for clients and candidates</p>
+          </div>
+        </div>
+
+        <div class="feature-grid">
+          <div class="card" style="padding:16px">
+            <h3 style="margin:0 0 8px">Quality Control</h3>
+            <p style="margin:0;color:var(--muted);line-height:1.7">
+              Admin review keeps the directory clean and credible.
+            </p>
+          </div>
+
+          <div class="card" style="padding:16px">
+            <h3 style="margin:0 0 8px">Fast Shortlisting</h3>
+            <p style="margin:0;color:var(--muted);line-height:1.7">
+              Search by role, skills, and availability to shortlist quickly.
+            </p>
+          </div>
+
+          <div class="card" style="padding:16px">
+            <h3 style="margin:0 0 8px">Simple Workflow</h3>
+            <p style="margin:0;color:var(--muted);line-height:1.7">
+              Candidate applies, admin approves, clients interview.
+            </p>
+          </div>
+        </div>
+
+        <div class="actions" style="margin-top:16px">
+          <button class="btn btn-primary" id="openAuth2" type="button">Continue to Login</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT YOU GET -->
+    <section class="panel section reveal">
+      <div class="inner">
+        <div class="section-title" style="margin-top:0">
+          <div>
+            <h3>What you get</h3>
+            <p>Everything needed for a hiring workflow</p>
+          </div>
+        </div>
+
+        <div class="feature-grid">
+          <div class="card" style="padding:16px">
+            <h3 style="margin:0 0 8px">Verified Listings</h3>
+            <p style="margin:0;color:var(--muted);line-height:1.7">
+              Candidates appear only after admin approval to keep quality high.
+            </p>
+          </div>
+
+          <div class="card" style="padding:16px">
+            <h3 style="margin:0 0 8px">Fast Discovery</h3>
+            <p style="margin:0;color:var(--muted);line-height:1.7">
+              Filter by role, skills, availability, and quickly shortlist.
+            </p>
+          </div>
+
+          <div class="card" style="padding:16px">
+            <h3 style="margin:0 0 8px">Resume Preview</h3>
+            <p style="margin:0;color:var(--muted);line-height:1.7">
+              Resume preview and download from each candidate profile.
+            </p>
+          </div>
+
+          <div class="card" style="padding:16px">
+            <h3 style="margin:0 0 8px">Interview Requests</h3>
+            <p style="margin:0;color:var(--muted);line-height:1.7">
+              Submit interview requests directly from a candidate profile.
+            </p>
+          </div>
+
+          <div class="card" style="padding:16px">
+            <h3 style="margin:0 0 8px">Role-Based Access</h3>
+            <p style="margin:0;color:var(--muted);line-height:1.7">
+              Admin tools are restricted and hidden from regular users.
+            </p>
+          </div>
+
+          <div class="card" style="padding:16px">
+            <h3 style="margin:0 0 8px">Modern UI</h3>
+            <p style="margin:0;color:var(--muted);line-height:1.7">
+              Black & orange theme with animation and motion effects.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="panel section reveal">
+      <div class="inner">
+        <div class="section-title" style="margin-top:0">
+          <div>
+            <h3>How it works</h3>
+            <p>From application to interview</p>
+          </div>
+        </div>
+
+        <div class="steps">
+          <div class="card" style="padding:16px">
+            <div class="step-num">1</div>
+            <h3 style="margin:10px 0 8px">Create account</h3>
+            <p style="margin:0;color:var(--muted);line-height:1.7">
+              Login to browse profiles and apply as talent.
+            </p>
+          </div>
+
+          <div class="card" style="padding:16px">
+            <div class="step-num">2</div>
+            <h3 style="margin:10px 0 8px">Submit profile</h3>
+            <p style="margin:0;color:var(--muted);line-height:1.7">
+              Add skills, tools, and optionally upload a resume.
+            </p>
+          </div>
+
+          <div class="card" style="padding:16px">
+            <div class="step-num">3</div>
+            <h3 style="margin:10px 0 8px">Admin review</h3>
+            <p style="margin:0;color:var(--muted);line-height:1.7">
+              Admin approves applications before listing.
+            </p>
+          </div>
+
+          <div class="card" style="padding:16px">
+            <div class="step-num">4</div>
+            <h3 style="margin:10px 0 8px">Interview request</h3>
+            <p style="margin:0;color:var(--muted);line-height:1.7">
+              Clients submit interview requests from the profile page.
+            </p>
+          </div>
+        </div>
+
+        <div class="actions" style="margin-top:16px">
+          <button class="btn btn-primary" id="openAuth3" type="button">Continue</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOR CLIENTS / FOR CANDIDATES -->
+    <section class="panel section reveal">
+      <div class="inner">
+        <div class="split">
+          <div class="card" style="padding:16px">
+            <h3 style="margin:0 0 8px">For Clients</h3>
+            <p style="margin:0;color:var(--muted);line-height:1.7">
+              Browse approved talent, view resumes, and send interview requests quickly.
+              Keep hiring organized with a curated shortlist.
+            </p>
+          </div>
+
+          <div class="card" style="padding:16px">
+            <h3 style="margin:0 0 8px">For Candidates</h3>
+            <p style="margin:0;color:var(--muted);line-height:1.7">
+              Create a professional profile, add your skills, and upload a resume.
+              Get listed after approval for better client visibility.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="panel section reveal">
+      <div class="big-cta">
+        <div>
+          <h3>Ready to continue?</h3>
+          <p>Login or create an account to access the portal.</p>
+        </div>
+        <div class="actions" style="margin-top:0">
+          <button class="btn btn-primary" id="openAuth4" type="button">Login / Register</button>
+          <button class="btn btn-ghost" id="scrollTopBtn" type="button">Back to top</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- AUTH PANEL -->
+    <section class="panel block reveal auth-panel section" id="authPanel" style="display:none">
+      <div class="inner" id="auth">
+        <div class="section-title" style="margin-top:0">
+          <div>
+            <h3>Access Portal</h3>
+            <p>Login or create an account</p>
+          </div>
+        </div>
+
+        <div class="grid" style="grid-template-columns: 1fr 1fr; gap:14px">
+          <div class="card" style="padding:16px">
+            <h3 style="margin:0 0 10px">Login</h3>
+            <form id="loginForm">
+              <div style="margin-top:10px">
+                <label>Email</label>
+                <input class="input" name="email" type="email" required autocomplete="username" />
+              </div>
+              <div style="margin-top:10px">
+                <label>Password</label>
+                <input class="input" name="password" type="password" required autocomplete="current-password" />
+              </div>
+              <div class="actions" style="margin-top:12px">
+                <button class="btn btn-primary" type="submit">Login</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="card" style="padding:16px">
+            <h3 style="margin:0 0 10px">Create account</h3>
+            <form id="registerForm">
+              <div style="margin-top:10px">
+                <label>Full name</label>
+                <input class="input" name="name" required autocomplete="name" />
+              </div>
+              <div style="margin-top:10px">
+                <label>Email</label>
+                <input class="input" name="email" type="email" required autocomplete="email" />
+              </div>
+              <div style="margin-top:10px">
+                <label>Password</label>
+                <input class="input" name="password" type="password" required minlength="6" autocomplete="new-password" />
+              </div>
+              <div class="actions" style="margin-top:12px">
+                <button class="btn btn-ghost" type="submit">Register</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+  <script src="js/login.js"></script>
+
+  <script>
+    const authPanel = document.getElementById("authPanel");
+    const openAuth = () => {
+    // ✅ track login panel opens
+    if (window.RA) RA.track("auth_open", { page: "login.html" });
+
+    authPanel.style.display = "block";
+    authPanel.classList.add("pop-in");
+    setTimeout(() => authPanel.scrollIntoView({ behavior: "smooth", block: "start" }), 80);
+    };
+
+    document.getElementById("openAuth").addEventListener("click", openAuth);
+    document.getElementById("openAuth2").addEventListener("click", openAuth);
+    document.getElementById("openAuth3").addEventListener("click", openAuth);
+    document.getElementById("openAuth4").addEventListener("click", openAuth);
+
+    document.getElementById("openAuthTop").addEventListener("click", (e) => {
+      e.preventDefault();
+      openAuth();
+    });
+
+    const learnMore = document.getElementById("learnMore");
+    document.getElementById("learnMoreBtn").addEventListener("click", () => {
+      const isOpen = learnMore.style.display === "block";
+      learnMore.style.display = isOpen ? "none" : "block";
+      if (!isOpen) {
+        learnMore.classList.add("pop-in");
+        setTimeout(() => learnMore.scrollIntoView({ behavior: "smooth", block: "start" }), 80);
+      }
+    });
+
+    document.getElementById("scrollTopBtn").addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>
+</body>
+</html>

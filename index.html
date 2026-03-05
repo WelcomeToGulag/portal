@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Company Name — Home</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+  <div class="bg-overlay"></div>
+  <div class="grid-noise"></div>
+
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="index.html" data-wipe>
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <h1>Company Name</h1>
+          <small>Talent Marketplace</small>
+        </div>
+      </a>
+
+      <nav class="navlinks">
+        <a href="index.html" data-wipe>Home</a>
+        <a href="talent.html" data-wipe>Browse Talent</a>
+        <a href="apply.html" data-wipe>Apply as Talent</a>
+        <a class="admin-only" href="admin.html" data-wipe>Admin</a>
+
+        <span id="userChip"></span>
+        <button id="logoutBtn" class="btn btn-ghost" type="button" style="display:none">Logout</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="hero container reveal">
+      <div class="wrap">
+        <div class="panel hero-left">
+          <div class="kicker"><span class="dot"></span> Hire • Interview • Decide</div>
+          <h2>Find ready-to-hire talent.</h2>
+          <p>Browse approved profiles, review resumes, and submit interview requests in seconds.</p>
+
+          <div class="actions">
+            <a class="btn btn-primary" href="talent.html" data-wipe>Browse Talent</a>
+            <a class="btn btn-ghost" href="apply.html" data-wipe>Apply as Talent</a>
+          </div>
+
+          <hr class="sep" />
+          <div class="pill"><strong>Process</strong> • Apply → Approve → Listed → Interview</div>
+        </div>
+
+        <div class="panel hero-right reveal">
+          <div class="stat">
+            <b>Approved-only listings</b>
+            <span>Only admin-approved candidates appear publicly.</span>
+          </div>
+          <div class="stat">
+            <b>Profile + Resume view</b>
+            <span>Open a profile to view details and resume preview.</span>
+          </div>
+          <div class="stat">
+            <b>Role-based access</b>
+            <span>Admin page is hidden and blocked for regular users.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> Company Name</div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
