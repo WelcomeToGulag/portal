@@ -62,7 +62,7 @@
     {
       id: uid(),
       status: "approved",
-      name: "Aira Dela Cruz",
+      name: "Mabelle Salmorin",
       role: "General VA",
       tagline: "Inbox, calendar, research, and admin support.",
       bio: "Organized and proactive VA focused on keeping client operations smooth.",
@@ -71,14 +71,14 @@
       rate: "$6/hr",
       availability: "Full-time",
       timezone: "Asia/Manila",
-      photo: svgAvatar("Aira Dela Cruz"),
+      photo: svgAvatar("Mabelle Salmorin"),
       portfolio: [],
       createdAt: Date.now() - 1000 * 60 * 60 * 24 * 2
     },
     {
       id: uid(),
       status: "approved",
-      name: "Miguel Santos",
+      name: "Jacob Berry",
       role: "Social Media VA",
       tagline: "Scheduling + Canva design support.",
       bio: "Social media assistant experienced in short-form content workflows.",
@@ -87,15 +87,15 @@
       rate: "$7/hr",
       availability: "Part-time",
       timezone: "Asia/Manila",
-      photo: svgAvatar("Miguel Santos"),
+      photo: svgAvatar("Jacob Berry"),
       portfolio: [],
       createdAt: Date.now() - 1000 * 60 * 60 * 24 * 5
     }
   ]);
 
   const seedUsers = () => ([
-    { id: "u_admin", role: "admin", name: "Admin", email: "admin", password: "admin" },
-    { id: "u_user", role: "user", name: "User", email: "user", password: "user" }
+    { id: "u_admin", role: "admin", name: "Admin", email: "admin@talenthub.com", password: "Admin123!" },
+    { id: "u_user", role: "user", name: "User", email: "user@gmail.com", password: "user" }
   ]);
 
   const seedAnalytics = () => ({
